@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendaftaran Anggota Baru - Gerakan Pramuka Perguruan Tinggi</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#profil" class="brand">
+        <img
+          src="assets/logo.png"
+          alt="Logo Pramuka Racana Perguruan Tinggi"
+          class="brand-logo"
+        />
+        <span class="brand-name">Racana Perguruan Tinggi</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <a href="#profil">Profil &amp; Tujuan</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#pendaftaran" class="nav-cta">Daftar Anggota</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Profil & Tujuan Organisasi -->
+    <section id="profil" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-identity">
+            <img
+              src="assets/logo.png"
+              alt="Lambang Gerakan Pramuka Racana Perguruan Tinggi"
+              class="hero-logo"
+            />
+            <span class="eyebrow">Penerimaan Anggota Baru (PAB)</span>
+          </div>
+          <h1>Sistem Pendaftaran Anggota Gerakan Pramuka Mahasiswa</h1>
+          <p class="lead">
+            Membina mahasiswa menjadi kader pemimpin yang berkarakter, disiplin, tangguh, dan peduli
+            terhadap sesama serta lingkungan kampus dan masyarakat berlandaskan Tri Satya dan Dasa Darma.
+          </p>
+          <a href="#pendaftaran" class="btn btn-primary">Daftar Sekarang</a>
+        </div>
+
+        <aside class="goal-card" aria-labelledby="tujuanTitle">
+          <h2 id="tujuanTitle">Tujuan Organisasi</h2>
+          <ul class="goal-list">
+            <li>Membentuk kepribadian, kepemimpinan, dan kemandirian anggota Pramuka di tingkat perguruan tinggi.</li>
+            <li>Mengembangkan keterampilan kepramukaan, SAR/kebencanaan, serta kerja sama tim.</li>
+            <li>Mengamalkan Tri Dharma Perguruan Tinggi melalui kegiatan bakti masyarakat dan pembinaan generasi muda.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Informasi Kegiatan -->
+    <section id="kegiatan" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <h2>Informasi Kegiatan Kepramukaan</h2>
+          <p>Rangkaian kegiatan pembinaan dan pengabdian rutin bagi anggota Racana.</p>
+        </div>
+
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="tag">Pembinaan &amp; Karakter</span>
+            <h3>Latihan Rutin &amp; Penerimaan Tamu Racana</h3>
+            <p>Penguatan materi kepramukaan, kepemimpinan, baris-berbaris, serta penanaman nilai Dasa Darma.</p>
+          </article>
+
+          <article class="activity-card">
+            <span class="tag">Petualangan &amp; Keterampilan</span>
+            <h3>Gladian Pimpinan &amp; Navigasi Lapangan</h3>
+            <p>Pelatihan manajemen regu, pioneering, peta-kompas, serta kesiapsiagaan menghadapi situasi darurat.</p>
+          </article>
+
+          <article class="activity-card">
+            <span class="tag">Pengabdian Masyarakat</span>
+            <h3>Bakti Sosial &amp; Kemah Bakti Desa</h3>
+            <p>Program pengabdian masyarakat, pelestarian lingkungan, serta pembinaan adik-adik penggalang dan penegak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir Pendaftaran -->
+    <section id="pendaftaran" class="section-block section-alt">
+      <div class="container form-wrapper">
+        <div class="section-header">
+          <h2>Formulir Pendaftaran Calon Anggota</h2>
+          <p>Isi data diri Anda secara lengkap dan pastikan alamat email aktif.</p>
+        </div>
+
+        <form id="formPendaftaran" class="registration-form" novalidate>
+          <div class="form-group">
+            <label for="namaLengkap">Nama Lengkap <span class="req">*</span></label>
+            <input
+              type="text"
+              id="namaLengkap"
+              name="namaLengkap"
+              placeholder="Contoh: Abdul Aziz"
+              required
+            />
+            <small class="error-text" id="errorNama"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nim">NIM <span class="req">*</span></label>
+              <input
+                type="text"
+                id="nim"
+                name="nim"
+                placeholder="Contoh: 241091700067"
+                required
+              />
+              <small class="error-text" id="errorNim"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email <span class="req">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Contoh: nama@email.com"
+                required
+              />
+              <small class="error-text" id="errorEmail"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="prodi">Program Studi <span class="req">*</span></label>
+            <select id="prodi" name="prodi" required>
+              <option value="">-- Pilih Program Studi --</option>
+              <option value="Sistem Informasi">Sistem Informasi</option>
+              <option value="Teknik Informatika">Teknik Informatika</option>
+              <option value="Manajemen">Manajemen</option>
+              <option value="Akuntansi">Akuntansi</option>
+              <option value="Pendidikan / Keguruan">Pendidikan / Keguruan</option>
+            </select>
+            <small class="error-text" id="errorProdi"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="alasan">Alasan Bergabung <span class="req">*</span></label>
+            <textarea
+              id="alasan"
+              name="alasan"
+              rows="4"
+              placeholder="Tuliskan motivasi Anda bergabung dengan Pramuka Perguruan Tinggi..."
+              required
+            ></textarea>
+            <small class="error-text" id="errorAlasan"></small>
+          </div>
+
+          <button type="submit" id="btnKirim" class="btn btn-primary btn-full">
+            Kirim Pendaftaran
+          </button>
+
+          <div id="notifikasiBox" class="notification-box" role="status" aria-live="polite"></div>
+        </form>
+
+        <div id="ringkasanPendaftar" class="submission-summary" hidden>
+          <h3>Calon Anggota Tercatat pada Sesi Ini</h3>
+          <ul id="daftarTercatat"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Gerakan Pramuka Perguruan Tinggi &bull; Salam Pramuka! &bull; pramuka@kampus.ac.id</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

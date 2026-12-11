@@ -1,0 +1,469 @@
+:root {
+  --bg: #faf5ee;
+  --surface: #fffdf9;
+  --surface-alt: #f2e5d3;
+  --primary: #5c3a21;
+  --primary-hover: #3e2514;
+  --accent-light: #d7b892;
+  --accent-soft: #ebd8be;
+  --text: #2b1a0e;
+  --muted: #6b4e38;
+  --border: #d8c2a6;
+  --danger: #b91c1c;
+  --success-bg: #e8f5e9;
+  --success-border: #2e7d32;
+  --success-text: #1b4332;
+  --error-bg: #fdecea;
+  --error-border: #b91c1c;
+  --error-text: #7f1d1d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header & Navigasi */
+.site-header {
+  background-color: var(--primary-hover);
+  color: #fffdf9;
+  border-bottom: 3px solid var(--accent-light);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: var(--surface);
+  padding: 2px;
+  border: 2px solid var(--accent-light);
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 1rem;
+  color: #faf5ee;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #f2e5d3;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: var(--accent-light);
+}
+
+.nav-menu a.nav-cta {
+  background-color: var(--accent-light);
+  color: var(--primary-hover);
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.nav-menu a.nav-cta:hover {
+  background-color: #e6caa7;
+  color: var(--primary-hover);
+}
+
+/* Hero & Profil */
+.hero-section {
+  background: linear-gradient(135deg, #f3e4cf 0%, #faf5ee 100%);
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: var(--surface);
+  padding: 4px;
+  border: 2px solid var(--primary);
+  box-shadow: 0 4px 12px rgba(62, 37, 20, 0.14);
+  flex-shrink: 0;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 0;
+}
+
+.hero-content h1 {
+  font-size: 2.1rem;
+  line-height: 1.25;
+  color: var(--primary-hover);
+  margin-bottom: 14px;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 22px;
+}
+
+.goal-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(62, 37, 20, 0.08);
+}
+
+.goal-card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.goal-list {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Section & Kegiatan */
+.section-block {
+  padding: 56px 0;
+}
+
+.section-alt {
+  background-color: var(--surface-alt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 32px;
+}
+
+.section-header h2 {
+  font-size: 1.65rem;
+  color: var(--primary-hover);
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--muted);
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.activity-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(62, 37, 20, 0.06);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary-hover);
+  background-color: var(--accent-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.activity-card h3 {
+  font-size: 1.1rem;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.activity-card p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Formulir Pendaftaran */
+.form-wrapper {
+  max-width: 720px;
+}
+
+.registration-form {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 6px 20px rgba(62, 37, 20, 0.09);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--primary-hover);
+  margin-bottom: 6px;
+  font-size: 0.93rem;
+}
+
+.req {
+  color: var(--danger);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background-color: #fffdfa;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(92, 58, 33, 0.18);
+}
+
+.form-group input.invalid,
+.form-group select.invalid,
+.form-group textarea.invalid {
+  border-color: var(--danger);
+}
+
+.error-text {
+  display: block;
+  color: var(--danger);
+  font-size: 0.82rem;
+  min-height: 18px;
+  margin-top: 4px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #fffdf9;
+  padding: 12px 20px;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.notification-box {
+  display: none;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 0.93rem;
+  font-weight: 500;
+}
+
+.notification-box.is-success {
+  display: block;
+  background-color: var(--success-bg);
+  border: 1px solid var(--success-border);
+  color: var(--success-text);
+}
+
+.notification-box.is-error {
+  display: block;
+  background-color: var(--error-bg);
+  border: 1px solid var(--error-border);
+  color: var(--error-text);
+}
+
+.submission-summary {
+  margin-top: 22px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 10px;
+  padding: 18px 22px;
+}
+
+.submission-summary h3 {
+  font-size: 1rem;
+  color: var(--primary-hover);
+  margin-bottom: 10px;
+}
+
+#daftarTercatat {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.site-footer {
+  background-color: var(--primary-hover);
+  color: #f2e5d3;
+  border-top: 3px solid var(--accent-light);
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.88rem;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Smartphone */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    padding: 12px 0;
+  }
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-section {
+    padding: 36px 0;
+  }
+
+  .hero-identity {
+    gap: 10px;
+  }
+
+  .hero-logo {
+    width: 56px;
+    height: 56px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .section-block {
+    padding: 40px 0;
+  }
+
+  .activity-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-form {
+    padding: 20px 16px;
+  }
+}
